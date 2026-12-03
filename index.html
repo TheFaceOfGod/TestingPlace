@@ -3,7 +3,7 @@
     <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
     <script src="script.js"></script>
     <script src="wall.js"></script>
-
+    <script src="randomwall.js"></script>
   </head>
   <body>
     <a-scene>
@@ -11,10 +11,12 @@
         <img src="backrooms.webp" id="wallpaper">
       </a-assets>
       <a-plane position="0 0 0" rotation="-90 0 0" width="150" height="150" color="green"></a-plane>
-      <a-box id="wall" src="#wallpaper"></a-box>
+      <a-box id="wall" src="#wallpaper" position="0 -10 0"></a-box>
       
       <a-sky color="blue"></a-sky>
-      <a-camera position="0 1 0">
+      <a-camera position="1 1 1">
         <a-cursor></a-cursor> 
       </a-camera>
+      </a-scene>
+  </body>
 </html>
