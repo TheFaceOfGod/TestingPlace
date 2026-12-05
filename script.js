@@ -1,5 +1,6 @@
 let rnd = (l,u) => Math.floor(Math.random()*(u-l) + l);
 let wall;
+let light; 
 let arrayofwalls = []
 let maze = [
   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
@@ -25,8 +26,8 @@ let maze = [
   "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
   "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
   "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
-  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
-  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
+  "xy--y--y--y--y--y--y--yyyyyy--y--y--y--y--y--y--yx",
+  "xy--y--y--y--y--y--y-y-yyyyy--y--y--y--y--y--y-y-x",
   "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
   "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
   "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
@@ -60,6 +61,7 @@ let scene;
 window.addEventListener("DOMContentLoaded",function() {
   scene = document.querySelector("a-scene");
   wall = document.getElementById("wall");
+  light = document.getElementById("light");
   for(let r = 0; r < maze.length; r++){
 
     let row = maze[r];
@@ -72,6 +74,9 @@ window.addEventListener("DOMContentLoaded",function() {
       else if(cols[c] == "y"){
         let WALL = new RandomWall(c, 0, r)
         arrayofwalls.push(WALL)
+      }
+      else if(cols[c] == "-"){
+        new Light(c, 0, r)
       }
     }
   }

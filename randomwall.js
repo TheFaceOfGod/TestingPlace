@@ -23,7 +23,7 @@ class RandomWall{
             scene.append(this.obj)
         }
         this.obj.addEventListener("click", ()=>{
-            this.nomore = true;
+            this.nomore = false;
             console.log("clicked")
         })
     }

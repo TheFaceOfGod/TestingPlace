@@ -3,15 +3,20 @@
     <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
     <script src="script.js"></script>
     <script src="wall.js"></script>
+    <script src="light.js"></script>
     <script src="randomwall.js"></script>
+
   </head>
   <body>
-    <a-scene>
+    <a-scene stats>
       <a-assets>
         <img src="backrooms.webp" id="wallpaper">
       </a-assets>
-      <a-plane position="0 0 0" rotation="-90 0 0" width="150" height="150" color="green"></a-plane>
-      <a-box id="wall" src="#wallpaper" position="0 -10 0"></a-box>
+      <a-light type="ambient" color="#222"></a-light>
+      <a-light id="light" intensity="0.5" type="point" color="#fdffeb" position="1 2.8 1"></a-light>
+      <a-box id="celing" position="25 3.1 25" roughness="0.75" width="51" height="0.2" depth="51"></a-box>
+      <a-box id="floor" position="25 -0.1 25" roughness="0.75" width="51" height="0.2" depth="51"></a-box>
+      <a-box id="wall" side="double" src="#wallpaper" position="0 -10 0"></a-box>
       
       <a-sky color="blue"></a-sky>
       <a-camera position="1 1 1">
