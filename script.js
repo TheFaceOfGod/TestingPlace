@@ -1,6 +1,5 @@
 let rnd = (l,u) => Math.floor(Math.random()*(u-l) + l);
-let wall;
-let light; 
+let wall, light, item;
 let arrayofwalls = []
 let maze = [
   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
@@ -62,6 +61,7 @@ window.addEventListener("DOMContentLoaded",function() {
   scene = document.querySelector("a-scene");
   wall = document.getElementById("wall");
   light = document.getElementById("light");
+  item = document.getElementById("item");
   for(let r = 0; r < maze.length; r++){
 
     let row = maze[r];
@@ -77,6 +77,7 @@ window.addEventListener("DOMContentLoaded",function() {
       }
       else if(cols[c] == "-"){
         new Light(c, 0, r)
+        new Item(c, 0, r)
       }
     }
   }

@@ -5,7 +5,7 @@
     <script src="wall.js"></script>
     <script src="light.js"></script>
     <script src="randomwall.js"></script>
-
+    <script src="item.js"></script>
   </head>
   <body>
     <a-scene stats>
@@ -14,12 +14,13 @@
       </a-assets>
       <a-light type="ambient" color="#222"></a-light>
       <a-light id="light" intensity="0.5" type="point" color="#fdffeb" position="1 2.8 1"></a-light>
-      <a-box id="celing" position="25 3.1 25" roughness="0.75" width="51" height="0.2" depth="51"></a-box>
-      <a-box id="floor" position="25 -0.1 25" roughness="0.75" width="51" height="0.2" depth="51"></a-box>
+      <a-box id="celing" position="24.5 3.1 25" roughness="0.75" width="50" height="0.2" depth="51"></a-box>
+      <a-box id="floor" position="24.5 -0.1 25" roughness="0.75" width="50" height="0.2" depth="51"></a-box>
+      <a-box id="item" position="1 0.3 1"  width="0.3" height="0.3" depth="0.3" color="red"></a-box>
       <a-box id="wall" side="double" src="#wallpaper" position="0 -10 0"></a-box>
       
       <a-sky color="blue"></a-sky>
-      <a-camera position="1 1 1">
+      <a-camera position="1 3.1 1">
         <a-cursor></a-cursor> 
       </a-camera>
       </a-scene>
