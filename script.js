@@ -9,7 +9,7 @@ let maze = [
   "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
   "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
   "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
-  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
+  "xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyx",
   "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
   "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
   "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
@@ -18,7 +18,7 @@ let maze = [
   "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
   "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
   "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
-  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
+  "xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyx",
   "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
   "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
   "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
@@ -30,29 +30,29 @@ let maze = [
   "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
   "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
   "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
-  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
-  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
-  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
-  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
-  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
-  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
-  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
-  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
-  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
-  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
-  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
-  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
-  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
-  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
-  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
-  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
+  "xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyx",
   "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
   "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
   "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
   "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
   "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
   "xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyx",
-  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
+  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
+  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
+  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
+  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
+  "xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyx",
+  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
+  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
+  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
+  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
+  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
+  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
+  "xy--y--y--y--y--y--y--yy--yy--y--y--y--y--y--y--yx",
+  "xy--y--y--y--y--y--y-y-y--yy--y--y--y--y--y--y-y-x",
+  "xyyyyyyyyyyyyyyyyyyyyyyy--yyyyyyyyyyyyyyyyyyyyyyyx",
+  "xxxxxxxxxxxxxxxxxxxxxxxx--xxxxxxxxxxxxxxxxxxxxxxxx",
 ];
 
 let scene;
@@ -77,7 +77,7 @@ window.addEventListener("DOMContentLoaded",function() {
       }
       else if(cols[c] == "-"){
         new Light(c, 0, r)
-        new Item(c, 0, r)
+        // new Item(c, 0, r)
       }
     }
   }
