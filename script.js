@@ -1,6 +1,7 @@
 let rnd = (l,u) => Math.floor(Math.random()*(u-l) + l);
-let wall, light, item;
-let arrayofwalls = []
+let wall, light, item, camera;
+let arrayofwalls = [];
+let arrayofitems = [];
 let maze = [
   "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
   "x--yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyx",
@@ -77,7 +78,8 @@ window.addEventListener("DOMContentLoaded",function() {
       }
       else if(cols[c] == "-"){
         new Light(c, 0, r)
-        // new Item(c, 0, r)
+        let ITEM = new Item(c, 0, r)
+        arrayofitems.push(ITEM)
       }
     }
   }
@@ -88,5 +90,23 @@ function loop(){
     let W = arrayofwalls[i];
     W.transparent();
   }
+
+  for(let ITEM of arrayofitems){
+    if(distance(ITEM.obj, camera) < 1){
+      camera.setAttribute("position", {x: 1, y: 1, z: 1})
+      console.log("touched")
+    }
+  }
   window.requestAnimationFrame(loop);
+}
+function distance(obj1,obj2){
+  let x1 = obj1.object3D.position.x;
+  let y1 = obj1.object3D.position.y;
+  let z1 = obj1.object3D.position.z;
+  let x2 = obj2.object3D.position.x;
+  let y2 = obj2.object3D.position.y;
+  let z2 = obj2.object3D.position.z;
+
+  let d = Math.sqrt(Math.pow(x1-x2,2) + Math.pow(y1-y2,2) + Math.pow(z1-z2,2));
+  return d;
 }
