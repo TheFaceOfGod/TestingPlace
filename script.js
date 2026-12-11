@@ -63,6 +63,7 @@ window.addEventListener("DOMContentLoaded",function() {
   wall = document.getElementById("wall");
   light = document.getElementById("light");
   item = document.getElementById("item");
+  camera = document.querySelector("a-camera");
   for(let r = 0; r < maze.length; r++){
 
     let row = maze[r];
@@ -92,11 +93,23 @@ function loop(){
   }
 
   for(let ITEM of arrayofitems){
-    if(distance(ITEM.obj, camera) < 1){
-      camera.setAttribute("position", {x: 1, y: 1, z: 1})
-      console.log("touched")
+    if(distance(ITEM.obj, camera) < 0.8){
+      camera.sendbacktospawn = true;
+      console.log("touched");
+    }
+    if(ITEM.obj.object3D.position.x == 1 && ITEM.obj.object3D.position.z == 1){
+      ITEM.remove;
     }
   }
+  if(camera.sendbacktospawn){
+    camera.object3D.position.x = 1;
+    camera.object3D.position.y = 1;
+    camera.object3D.position.z = 1;
+    camera.sendbacktospawn = false;
+  }
+
+
+
   window.requestAnimationFrame(loop);
 }
 function distance(obj1,obj2){
